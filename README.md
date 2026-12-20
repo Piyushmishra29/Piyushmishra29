@@ -8,7 +8,27 @@ I'm **Piyush — Pi for short.** One week I'm flying a drone over a coffee estat
 
 This page is the map. Start anywhere.
 
-[**01 Air**](#01--air) &nbsp;·&nbsp; [**02 Web**](#02--web) &nbsp;·&nbsp; [**03 Bench**](#03--bench) &nbsp;·&nbsp; [**04 Edit**](#04--edit) &nbsp;·&nbsp; [**05 Rack**](#05--rack) &nbsp;·&nbsp; [**All repositories ↗**](https://github.com/Piyushmishra29?tab=repositories)
+[**Now**](#now--bro-knows-a-trail) &nbsp;·&nbsp; [**01 Air**](#01--air) &nbsp;·&nbsp; [**02 Web**](#02--web) &nbsp;·&nbsp; [**03 Bench**](#03--bench) &nbsp;·&nbsp; [**04 Edit**](#04--edit) &nbsp;·&nbsp; [**05 Rack**](#05--rack) &nbsp;·&nbsp; [**All repositories ↗**](https://github.com/Piyushmishra29?tab=repositories)
+
+<br>
+
+## Now · Bro Knows A Trail
+
+**What I'm building right now: a trail map you can fly through.**
+
+<p align="center"><a href="https://trails.broknowsaspot.online"><img src="assets/trails-hero.jpg" width="100%" alt="Bro Knows A Trail: a trek route drawn over 3D satellite terrain."></a></p>
+
+Pick a trek and the route draws itself over 3D terrain, with the climb, the weather, photos, and how to get in when it sits inside a park. About 170,000 trails across 95 countries, built from OpenStreetMap and other open data, then curated so it lists places worth the detour and leaves out the rest.
+
+| Open it | What it is |
+| :--- | :--- |
+| [**Trails ↗**](https://trails.broknowsaspot.online) | The explorer. Search a region, open a trail, save it for later. |
+| [**Tide charts ↗**](https://surf.broknowsaspot.online) | Tide curves and surf forecasts for the breaks I keep going back to. |
+| [**Trips ↗**](https://broknowsaspot.online) | Small-group trips. The first one is eight days down Sri Lanka's south coast. |
+| [**The data ↗**](https://trails.broknowsaspot.online/data/) | Live numbers, and how the map is stored and served. |
+| [**The code ↗**](https://github.com/Piyushmishra29/bro-knows-a-trail) | All of it, open source. One Postgres database does most of the work. |
+
+<sub>POSTGIS · PG_TILESERV · POSTGREST · MAPLIBRE GL · OPEN-METEO</sub>
 
 <br>
 
